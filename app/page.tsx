@@ -55,7 +55,7 @@ export default function Home() {
               />
 
               <span className="text-2xl font-bold tracking-tight">
-                matcha.
+                Matcha Na TeWe 
               </span>
             </a>
 
